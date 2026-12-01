@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <title>NL Avatar Forge</title>
+  <style>
+    /* 🌟 修复布局：保证两侧都能撑满全屏 */
+    html, body { height: 100%; margin: 0; overflow: hidden; background: #1a1a2e; color: white; font-family: sans-serif; }
+    body { display: flex; }
+    
+    /* 左侧侧边栏 */
+    #sidebar {
+      width: 250px;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.7);
+      padding: 20px;
+      box-sizing: border-box;
+      overflow-y: auto;
+      border-right: 1px solid #333;
+      flex-shrink: 0;
+    }
+    #sidebar h2 { font-size: 18px; border-bottom: 1px solid #555; padding-bottom: 10px; }
+    .part-category { margin-bottom: 20px; }
+    .part-category h3 { font-size: 14px; color: #aaa; margin-bottom: 10px; }
+    .part-item {
+      background: #333;
+      padding: 10px;
+      margin-bottom: 8px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.2s;
+      display: flex;
+      justify-content: space-between;
+    }
+    .part-item:hover { background: #555; }
+    .part-item.active { background: #4CAF50; }
+    
+    /* 右侧 3D 画布 */
+    #canvas-container { 
+      flex-grow: 1; 
+      position: relative; 
+      height: 100%; 
+    }
+    #ui-prompt {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      background: rgba(0,0,0,0.6);
+      padding: 15px;
+      border-radius: 8px;
+      z-index: 10;
+    }
+    input, button { padding: 8px; border-radius: 4px; border: none; }
+    button { background: #4CAF50; color: white; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <!-- 左侧列表 -->
+  <div id="sidebar">
+    <h2>👗 衣柜 / 积木盒</h2>
+    
+    <div class="part-category">
+      <h3>头发 (Hair)</h3>
+      <div id="list-hair"></div>
+    </div>
+
+    <div class="part-category">
+      <h3>鞋子 (Shoes)</h3>
+      <div id="list-shoes"></div>
+    </div>
+    
+    <div class="part-category">
+      <h3>测试 (Body)</h3>
+      <div id="list-body"></div>
+    </div>
+    
+    <div id="tuning-panel" style="display:none; border-top: 1px solid #555; padding-top: 15px; margin-top: 15px;">
+      <h3 style="color: #4CAF50;">🔧 零件微调器</h3>
+      <label>缩放 (Scale): <input type="range" id="p-scale" min="0.01" max="5" step="0.01" value="1"></label>
+      <span id="val-scale">1.0</span>
+      
+      <label>上下 (Y): <input type="range" id="p-y" min="-2" max="2" step="0.01" value="0"></label>
+      <span id="val-y">0.0</span>
+      
+      <label>前后 (Z): <input type="range" id="p-z" min="-2" max="2" step="0.01" value="0"></label>
+      <span id="val-z">0.0</span>
+    </div>
+  </div>
+
+  <!-- 右侧画布区域 -->
+  <div id="canvas-container">
+    <div id="ui-prompt">
+      <input id="prompt" type="text" placeholder="输入描述，如：大长腿、换头发" style="width: 250px;" />
+      <button id="apply">应用</button>
+    </div>
+  </div>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/",
+        "@pixiv/three-vrm": "https://cdn.jsdelivr.net/npm/@pixiv/three-vrm@3.1.0/lib/three-vrm.module.min.js"
+      }
+    }
+  </script>
+  <script type="module" src="./preview.js"></script>
+</body>
+</html>

@@ -1,0 +1,434 @@
+{
+  "body.build": {
+    "keywords": [
+      "纤细",
+      "苗条",
+      "匀称",
+      "健壮",
+      "丰满",
+      "slender",
+      "slim",
+      "average",
+      "athletic",
+      "curvy"
+    ],
+    "values": {
+      "纤细": "slender",
+      "苗条": "slim",
+      "匀称": "average",
+      "健壮": "athletic",
+      "丰满": "curvy",
+      "slender": "slender",
+      "slim": "slim",
+      "average": "average",
+      "athletic": "athletic",
+      "curvy": "curvy"
+    }
+  },
+  "body.proportions.bust": {
+    "keywords": [
+      "平胸",
+      "纤薄",
+      "中等",
+      "丰满",
+      "巨乳",
+      "flat",
+      "small",
+      "moderate",
+      "busty",
+      "huge"
+    ],
+    "values": {
+      "平胸": 0.15,
+      "纤薄": 0.3,
+      "中等": 0.5,
+      "丰满": 0.75,
+      "巨乳": 0.9,
+      "flat": 0.15,
+      "small": 0.3,
+      "moderate": 0.5,
+      "busty": 0.75,
+      "huge": 0.9
+    }
+  },
+  "body.proportions.waist": {
+    "keywords": [
+      "粗腰",
+      "普通",
+      "纤细",
+      "小蛮腰",
+      "极细",
+      "thick",
+      "normal",
+      "slim",
+      "narrow",
+      "tiny"
+    ],
+    "values": {
+      "粗腰": 0.7,
+      "普通": 0.5,
+      "纤细": 0.35,
+      "小蛮腰": 0.2,
+      "极细": 0.1,
+      "thick": 0.7,
+      "normal": 0.5,
+      "slim": 0.35,
+      "narrow": 0.2,
+      "tiny": 0.1
+    }
+  },
+  "body.proportions.hip_width": {
+    "keywords": [
+      "窄臀",
+      "普通",
+      "宽臀",
+      "丰满",
+      "极宽",
+      "narrow",
+      "normal",
+      "wide",
+      "curvy",
+      "huge"
+    ],
+    "values": {
+      "窄臀": 0.3,
+      "普通": 0.5,
+      "宽臀": 0.7,
+      "丰满": 0.8,
+      "极宽": 0.9,
+      "narrow": 0.3,
+      "normal": 0.5,
+      "wide": 0.7,
+      "curvy": 0.8,
+      "huge": 0.9
+    }
+  },
+  "body.proportions.leg_length": {
+    "keywords": [
+      "短腿",
+      "普通",
+      "长腿",
+      "大长腿",
+      "极长",
+      "short",
+      "normal",
+      "long",
+      "very long",
+      "extreme"
+    ],
+    "values": {
+      "短腿": 0.3,
+      "普通": 0.5,
+      "长腿": 0.7,
+      "大长腿": 0.85,
+      "极长": 0.95,
+      "short": 0.3,
+      "normal": 0.5,
+      "long": 0.7,
+      "very long": 0.85,
+      "extreme": 0.95
+    }
+  },
+  "body.proportions.shoulder_width": {
+    "keywords": [
+      "窄肩",
+      "普通",
+      "宽肩",
+      "极宽",
+      "小骨架",
+      "narrow",
+      "normal",
+      "broad",
+      "very broad",
+      "petite"
+    ],
+    "values": {
+      "窄肩": 0.3,
+      "普通": 0.5,
+      "宽肩": 0.7,
+      "极宽": 0.9,
+      "小骨架": 0.25,
+      "narrow": 0.3,
+      "normal": 0.5,
+      "broad": 0.7,
+      "very broad": 0.9,
+      "petite": 0.25
+    }
+  },
+  "eyes.shape": {
+    "keywords": [
+      "圆眼",
+      "杏眼",
+      "丹凤眼",
+      "细长眼",
+      "下垂眼",
+      "round",
+      "almond",
+      "phoenix",
+      "narrow",
+      "droopy"
+    ],
+    "values": {
+      "圆眼": "round",
+      "杏眼": "almond",
+      "丹凤眼": "phoenix",
+      "细长眼": "narrow",
+      "下垂眼": "droopy",
+      "round": "round",
+      "almond": "almond",
+      "phoenix": "phoenix",
+      "narrow": "narrow",
+      "droopy": "droopy"
+    }
+  },
+  "eyes.size": {
+    "keywords": [
+      "小眼",
+      "普通",
+      "大眼",
+      "巨眼",
+      "细眯眼",
+      "small",
+      "normal",
+      "large",
+      "huge",
+      "tiny"
+    ],
+    "values": {
+      "小眼": 0.3,
+      "普通": 0.5,
+      "大眼": 0.7,
+      "巨眼": 0.9,
+      "细眯眼": 0.2,
+      "small": 0.3,
+      "normal": 0.5,
+      "large": 0.7,
+      "huge": 0.9,
+      "tiny": 0.2
+    }
+  },
+  "eyebrows.shape": {
+    "keywords": [
+      "平眉",
+      "弯眉",
+      "柳叶眉",
+      "挑眉",
+      "细眉",
+      "粗眉",
+      "straight",
+      "curved",
+      "willow",
+      "arched",
+      "thin",
+      "thick"
+    ],
+    "values": {
+      "平眉": "straight",
+      "弯眉": "curved",
+      "柳叶眉": "willow",
+      "挑眉": "arched",
+      "细眉": "thin",
+      "粗眉": "thick",
+      "straight": "straight",
+      "curved": "curved",
+      "willow": "willow",
+      "arched": "arched",
+      "thin": "thin",
+      "thick": "thick"
+    }
+  },
+  "mouth.fullness": {
+    "keywords": [
+      "薄唇",
+      "普通",
+      "厚唇",
+      "丰厚",
+      "极厚",
+      "thin",
+      "normal",
+      "full",
+      "plump",
+      "huge"
+    ],
+    "values": {
+      "薄唇": 0.2,
+      "普通": 0.5,
+      "厚唇": 0.7,
+      "丰厚": 0.8,
+      "极厚": 0.95,
+      "thin": 0.2,
+      "normal": 0.5,
+      "full": 0.7,
+      "plump": 0.8,
+      "huge": 0.95
+    }
+  },
+  "cheeks.fat": {
+    "keywords": [
+      "瘦削",
+      "普通",
+      "圆润",
+      "婴儿肥",
+      "极胖",
+      "thin",
+      "normal",
+      "round",
+      "chubby",
+      "fat"
+    ],
+    "values": {
+      "瘦削": 0.15,
+      "普通": 0.5,
+      "圆润": 0.7,
+      "婴儿肥": 0.8,
+      "极胖": 0.95,
+      "thin": 0.15,
+      "normal": 0.5,
+      "round": 0.7,
+      "chubby": 0.8,
+      "fat": 0.95
+    }
+  },
+  "ears.elf_factor": {
+    "keywords": [
+      "人类耳",
+      "微尖",
+      "精灵耳",
+      "极尖",
+      "正常",
+      "human",
+      "slightly pointed",
+      "elf",
+      "very pointed",
+      "normal"
+    ],
+    "values": {
+      "人类耳": 0.0,
+      "微尖": 0.3,
+      "精灵耳": 0.7,
+      "极尖": 1.0,
+      "正常": 0.0,
+      "human": 0.0,
+      "slightly pointed": 0.3,
+      "elf": 0.7,
+      "very pointed": 1.0,
+      "normal": 0.0
+    }
+  },
+  "hair.style": {
+    "keywords": [
+      "直发",
+      "卷发",
+      "波浪",
+      "马尾",
+      "双马尾",
+      "短发",
+      "straight",
+      "curly",
+      "wavy",
+      "ponytail",
+      "twintails",
+      "short"
+    ],
+    "values": {
+      "直发": "straight",
+      "卷发": "curly",
+      "波浪": "wavy",
+      "马尾": "ponytail",
+      "双马尾": "twintails",
+      "短发": "short",
+      "straight": "straight",
+      "curly": "curly",
+      "wavy": "wavy",
+      "ponytail": "ponytail",
+      "twintails": "twintails",
+      "short": "short"
+    }
+  },
+  "hair.length": {
+    "keywords": [
+      "极短",
+      "短发",
+      "中长发",
+      "长发",
+      "及腰",
+      "长发及地",
+      "buzz",
+      "short",
+      "medium",
+      "long",
+      "waist",
+      "floor"
+    ],
+    "values": {
+      "极短": 0.1,
+      "短发": 0.25,
+      "中长发": 0.5,
+      "长发": 0.75,
+      "及腰": 0.85,
+      "长发及地": 1.0,
+      "buzz": 0.1,
+      "short": 0.25,
+      "medium": 0.5,
+      "long": 0.75,
+      "waist": 0.85,
+      "floor": 1.0
+    }
+  },
+  "tail.type": {
+    "keywords": [
+      "猫尾",
+      "狐狸尾",
+      "狼尾",
+      "龙尾",
+      "恶魔尾",
+      "无尾",
+      "cat",
+      "fox",
+      "wolf",
+      "dragon",
+      "demon",
+      "none"
+    ],
+    "values": {
+      "猫尾": "cat",
+      "狐狸尾": "fox",
+      "狼尾": "wolf",
+      "龙尾": "dragon",
+      "恶魔尾": "demon",
+      "无尾": "none",
+      "cat": "cat",
+      "fox": "fox",
+      "wolf": "wolf",
+      "dragon": "dragon",
+      "demon": "demon",
+      "none": "none"
+    }
+  },
+  "tail.enabled": {
+    "keywords": [
+      "有尾巴",
+      "无尾巴",
+      "长尾巴",
+      "短尾巴",
+      "有尾",
+      "无尾",
+      "with tail",
+      "no tail",
+      "has tail",
+      "without tail"
+    ],
+    "values": {
+      "有尾巴": true,
+      "无尾巴": false,
+      "长尾巴": true,
+      "短尾巴": true,
+      "有尾": true,
+      "无尾": false,
+      "with tail": true,
+      "no tail": false,
+      "has tail": true,
+      "without tail": false
+    }
+  }
+}
